@@ -1,6 +1,6 @@
-# Welcome to My Unsupervised Learning Project Page
+# Unsupervised Learning Project Page
 
-Welcome to my unsupervised learning project page! Below, I provide links to two exciting projects that explore the use of unsupervised techniques for solving real-world problems in medical imaging. Each project leverages state-of-the-art neural network architectures and data-driven approaches to address unique challenges. 
+Below, I provide links to two projects that explore the use of unsupervised techniques for solving real-world problems in medical imaging. Each project leverages state-of-the-art neural network architectures and data-driven approaches to address unique challenges. 
 
 ## Projects
 
