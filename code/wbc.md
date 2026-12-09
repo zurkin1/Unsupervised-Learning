@@ -6,7 +6,7 @@
 - Our primary approach will involve employing a pre-trained neural network as foundational model, using ResNet50 pretrained on ImageNet as autoEncoder.
 - It's important to note that we are prohibited from using the provided labels directly for this task (hence it is an unsupervised task).
 
-![image.png](wbc_files/inline_4.png)
+![image.png](wbc_files/hematopoiesis.png)
 
 - We took an unsupervised learning method approach.
 - We built a deep learning network using a backbone of Resnet50 pre trained network and trained a variational autoencoder on top of it. At the same time we added a clustering layer.
