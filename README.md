@@ -4,7 +4,7 @@ Below, I provide links to two projects that explore the use of unsupervised tech
 
 ## Projects
 
-### [1. Unsupervised White Blood Cell Detection](./code/wbc.ipynb)
+### [1. Unsupervised White Blood Cell Detection](./code/wbc.md)
 This project tackles the challenge of identifying white blood cell types and matching treatments to individual patients using a dataset of blood cell images. The dataset includes images and XML files with bounding box annotations, along with subcategory labels in a CSV file. Using a ResNet50 model pretrained on ImageNet, I developed an unsupervised approach to detect and classify white blood cells without relying on the provided labels, adhering to the task's constraints.
 
 ### [2. Unsupervised Learning Using Tumor Cell Images](./ul.md)
