@@ -494,7 +494,9 @@ if __name__ == '__main__':
 ![image.png](wbc_files/attachment_2.png)
 
 Image taken from the original paper.
-Model Layers
+
+## Model Layers
+```text
 DEC(
   (autoencoder): ResNetAutoEncoder(
     (resnet): ResNet(
@@ -909,6 +911,7 @@ DEC(
   )
   (clusteringlayer): ClusteringLayer()
 )
+```
 ## Results After 100 Epochs
 In some epochs we can see a significant improvement. Only the best models are kept.
 
