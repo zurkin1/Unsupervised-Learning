@@ -8,6 +8,7 @@
 and (2) parameter optimization (i.e., clustering), where we
 iterate between computing an auxiliary target distribution
 and minimizing the Kullback–Leibler (KL) divergence to it.
+The clustering layer amplifies groupings that already exist in the features. It doesn't use the labels (hence unsupervised) and its job is to sharpen the sepration between clusters of cells (its loss is fed back to the autoencoder).
 - It's important to note that we are prohibited from using the provided labels directly for this task (hence it is an unsupervised task).
 
 ![image.png](wbc_files/hematopoiesis.png)
@@ -932,6 +933,8 @@ Cluster assignment for input image BloodImage_00100.jpg: 0
 Clustering assignment reveal a Monocyte cell type.
 
 ### References
+https://www.kaggle.com/competitions/wbc-bench-2026
+
 https://www.kaggle.com/datasets/paultimothymooney/blood-cells/code
 
 https://www.kaggle.com/code/paultimothymooney/identify-blood-cell-subtypes-from-images

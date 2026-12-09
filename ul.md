@@ -16,7 +16,7 @@ The challenge data contains around 400,00 images, partitioned to train (where la
 
 An example of plate, well and six channel images
 
-The winner of the challenge reached an accuracy above 0.99. He implemented a bag of methods in designing a deep learning model that included:
+Bag of methods were used in designing deep learning models that were used in that challenge:
 
  - Data augmentation
  - Cutmix regioal dropout (https://arxiv.org/abs/1905.04899)
@@ -27,7 +27,13 @@ The winner of the challenge reached an accuracy above 0.99. He implemented a bag
  - Nvidia apex.amp 16 bits float training (https://github.com/NVIDIA/apex)
 
 ![](/pics/pic2.png)
-These eight images (taken from rxrx.ai) demonstrate the batch effect on two different cell types (in rows)
+
+These eight images (taken from rxrx.ai) demonstrate the batch effect on two different cell types (in rows). Within each row, the cells should look the same, yet the colour and brightness change from column to column.
+
+- **Layout:** each row is one cell type and each column is a different experimental batch run over the same ell type. The cells received the same treatment, as in the original rxrx.ai figure.
+- **What changes:** the overall tint (greenish in columns 1 and 3, reddish in columns 2 and 4), the brightness, the contrast and how densely the cells are packed.
+- **Why that means a batch effect:** the cells' biology is the same along a row, so these differences come from the experiment run itself, such as staining, imaging or plate preparation. The same column pattern also appears for both cell types, which points to the batch rather than the cells.
+- **Why it matters:** a model can learn "which batch" instead of "which treatment".
 
 ### Unsupervised Learning
 In many real world machine learning problems, availability of data is the real bottleneck prohibiting the model from getting high accuracy. Even in cases where data is available, providing accurate labels for it is another challenging problem. Visual tasks, where deep learning excels, require huge amounts of data that can reach millions of images. These images are mandatory for the deep network to properly converge and learn the proper parameters weights. In state of the art networks, the number of parameters to learn reaches billions. This makes the problem of labeled data availability even harder.
