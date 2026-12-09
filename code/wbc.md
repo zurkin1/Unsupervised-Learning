@@ -3,7 +3,11 @@
 - In this project, our objective is to employ a data-driven approach to identify the type of white blood cell and match appropriate treatments to individual patients.
 - To address this challenge, we will utilize a public blood cell dataset consisting of cell images. These images encompass various types of blood cells, such as red blood cells (RBC), white blood cells (WBC), and platelets.
 - Additionally, each image is associated with an XML file that contains information about the primary category and bounding boxes for individual cells. The main labels file (labels.csv) further provides subcategories for the white blood cells (WBC) within each image.
-- Our primary approach will involve employing a pre-trained neural network as foundational model, using ResNet50 pretrained on ImageNet as autoEncoder.
+- Our primary approach involves employing a pre-trained neural network as foundational model, using ResNet50 pretrained on ImageNet as autoEncoder.
+- The novel architecture combiness two phases: (1) parameter initialization with a deep autoencoder (Vincent et al., 2010)
+and (2) parameter optimization (i.e., clustering), where we
+iterate between computing an auxiliary target distribution
+and minimizing the Kullback–Leibler (KL) divergence to it.
 - It's important to note that we are prohibited from using the provided labels directly for this task (hence it is an unsupervised task).
 
 ![image.png](wbc_files/hematopoiesis.png)
